@@ -1,0 +1,395 @@
+@font-face {
+    font-family: 'GMarketSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff') format('woff');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'GMarketSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'GMarketSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background-color: #ffffff;
+    color: #050505;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 480px;
+}
+
+.header1,
+.header2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.header-txt {
+    font-size: 18px;
+    font-weight: 500;
+    color: #050505;
+    font-family: 'GMarketSans', sans-serif;
+}
+
+.header2 {
+    display: none;
+}
+
+.direct-btn {
+    color: #888888;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.arrow-icon {
+    rotate: 90deg;
+    width: 18px;
+    height: 18px;
+    margin-left: 5px;
+}
+
+nav {
+    display: flex;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-wrapper {
+    height: 100%;
+}
+
+.swiper-slide {
+    padding: 30px 60px;
+    height: 100%;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    h2 {
+        font-size: 16px;
+        font-family: 'GMarketSans', sans-serif;
+        font-weight: 500;
+    }  
+}
+
+.banner-txt {
+    letter-spacing: -1px;
+}
+
+.banner-title {
+    font-size: 24px;
+    font-family: 'GMarketSans', sans-serif;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.banner-desc {
+    font-size: 14px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+}
+
+.megaphone-icon {
+    width: 18px;
+    height: 18px;
+    margin-left: 5px;
+}
+
+.slide1 {
+    background: linear-gradient(to left, #01C51C, #048BE9);
+}
+
+.slide2 {
+    background-color: #2E8CE7;
+}
+
+.smile-img {
+    width: 18px;
+    height: 18px;
+    margin-right: 5px;
+    margin-bottom: -5px;
+}
+
+.banner-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+    display: none;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: #fff;
+}
+
+.tab {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 120px 120px 120px;
+    gap: 0 5px;
+}
+
+
+.conts-menu-list {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 0;
+
+    li {
+        font-size: 14px;
+        font-weight: 500;
+        color: #696969;
+    }
+
+    span {
+        color: #eee;
+    }
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    
+    p {
+        font-size: 14px;
+    }
+}
+
+.item-link {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    flex: 1;           /* 남은 공간 차지해서 카트 아이콘과의 배치 유지 */
+    text-decoration: none;
+    color: inherit;
+}
+
+.badge {
+    background-color: #01C51C;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 4px;
+}
+
+.item .tab-item-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #d6d6d6;
+}
+
+.item-txt {
+    line-height: 1.5;
+    margin-right: 10px;
+    min-width: 0;
+
+    p {
+        font-size: 12px;
+    }
+
+    p.discount-rate {
+        font-size: 16px;
+    }
+
+    p:first-child {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        margin-bottom: 10px;
+    }
+
+    p:last-child:not(.discount-rate) {
+        padding-top: 4px;
+    }
+}
+
+.brand-name {
+    font-weight: 500;
+    color: #7386da;
+}
+
+.old-price {
+    color: #eb2825;
+    font-family: 'GMarketSans', sans-serif;
+    padding-top: 4px;
+
+    span {
+        text-decoration: line-through;
+        color: #b1b0b0;
+        font-size: 10px;
+    }
+}
+
+.discount-rate {
+    font-size: 16px;
+    font-weight: 400;
+    color: #eb2825;
+    line-height: 1.2;
+}
+
+.discount-price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #eb2825;
+    font-family: 'GMarketSans', sans-serif;
+}
+
+.price {
+    font-family: 'GMarketSans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #696969;
+}
+
+.cart-icon {
+    position: relative;
+    
+    img {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    right: 153px;
+    top: 7px;
+    }
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    background-color: #f2f2f2;
+    color: #696969;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 30px;
+    border: 1px solid #d6d6d6;
+    margin: 15px 0;
+}
+
+.more-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conts1,
+.conts2 {
+    display: none;
+}
+
+.conts1.is-visible,
+.conts2.is-visible {
+    display: block;
+}
+
+.menu-list1 li.is-active {
+    color: #fff;
+    background-color: #01C51C;
+    padding: 8px 35px;
+    margin: -8px -35px;
+    border-radius: 30px;
+}
+.menu-list2 li.is-active {
+    color: #fff;
+    background-color: #30265d;
+    padding: 8px 35px;
+    margin: -8px -35px;
+    border-radius: 30px;
+}
+
+.line {
+    width: 100%;
+    height: 0.6px;
+    background-color: #d6d6d6;
+    margin-bottom: 10px;
+}
+
+.num-badge {
+    background-color: #2E8CE7;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px;
+}
+
+

@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>markup-test1</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- header -->
+        <header>
+            <div class="header1">
+                <h2 class="header-txt">지금부터의 신선마켓, 스마일프레시</h2>
+                <nav>
+                    <a href="#" class="direct-btn">바로가기
+                        <img src="./assets/img/up-arrow.png" alt="화살표 아이콘" class="arrow-icon">
+                    </a>
+                </nav>
+            </div>
+
+            <div class="header2">
+                <h2 class="header-txt">오늘 주문 내일 도착,스마일배송</h2>
+                <nav>
+                    <a href="#" class="direct-btn">바로가기
+                    <img src="./assets/img/up-arrow.png" alt="화살표 아이콘" class="arrow-icon">
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="conts-sec">
+
+                <!-- 배너 Swiper -->
+                <div class="banner swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slide1">
+                            <div class="banner-txt">
+                                <h2>
+                                    <img src="./assets/img/smile-img.webp" alt="스마일 이미지" class="smile-img"><strong>스마일</strong>프레시
+                                </h2>
+                                <p class="banner-title">
+                                    클럽 고객은 <br>
+                                    매일 15% 할인
+                                </p>
+                                <p class="banner-desc">
+                                    클럽 첫 구매 시 50%할인
+                                </p>
+                            </div>
+                            <img src="./assets/img/banner1-img.png" alt="배너1 이미지" class="banner-img">
+                        </div>
+                        <div class="swiper-slide slide2">
+                            <div class="banner-txt">
+                                <h2>
+                                    <img src="./assets/img/smile-img.webp" alt="스마일 이미지" class="smile-img"><strong>스마일</strong>배송
+                                </h2>
+                                <p class="banner-title">
+                                    알뜰하게 쇼핑하기 <br>
+                                    최대 40% 할인
+                                </p>
+                                <p class="banner-desc">
+                                    스타배송 "단독"진행
+                                    <img src="./assets/img/megaphone-icon.png" alt="매가폰 아이콘" class="megaphone-icon">
+                                </p>
+                            </div>
+                            <img src="./assets/img/banner2-img.webp" alt="배너2 이미지" class="banner-img">
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+
+
+                <div class="conts1 is-visible">
+                    <ul class="conts-menu-list menu-list1">
+                        <li>
+                            <a href="#">하나더</a>
+                        </li>
+                        <li>
+                            <span>|</span>
+                        </li>
+                        <li>
+                            <a href="#">전단상품</a>
+                        </li>
+                        <li>
+                            <span>|</span>
+                        </li>
+                        <li>
+                            <a href="#">오반장</a>
+                        </li>
+                    </ul>
+
+                    <div class="line"></div>
+                
+                    <div class="conts1-tab1-wrap">
+                        <div class="conts1-tab1 tab">
+                            <div class="item tab1-item1">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab1-item1.webp" alt="하나더 상품1" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">2개 사면 할인</span>
+                                        <p><span class="brand-name">크리넥스</span> 크리넥스 3겹 순수 소프트 내추럴 30팩</p>
+                                        <p class="old-price">쿠폰적용가<span> 291,200원</span></p>
+                                        <p class="discount-rate">75%<span class="discount-price"> 69,890원</span></p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>  
+                            </div>
+                            <div class="item tab1-item2">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab1-item2.webp" alt="하나더 상품2" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">2개 사면 할인</span>
+                                        <p><span class="brand-name">백설</span> CJ 다담 순두부 찌개 양념 140g</p>
+                                        <p><span class="price">2,380</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab1-item3">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab1-item3.webp" alt="하나더 상품3" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">2개 사면 할인</span>
+                                        <p><span class="brand-name">백설</span> 다담 된장찌개 양념 500g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab1-item4">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab1-item4.webp" alt="하나더 상품4" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">2개 사면 할인</span>
+                                        <p><span class="brand-name">비비고</span> CJ 비비고 소고기듬뿍 설렁탕 460g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab1-item5">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab1-item5.webp" alt="하나더 상품5" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">2개 사면 할인</span>
+                                        <p><span class="brand-name">차오차이</span> 차오차이 130직화간짜장 180g</p>
+                                        <p><span class="price">3,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab1-item6">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab1-item6.webp" alt="하나더 상품6" class="tab-item-img">   
+                                    <div class="item-txt">
+                                        <span class="badge">2개 사면 할인</span>
+                                        <p><span class="brand-name">비비고</span> 비비고물만두 315g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                        </div>
+                        <a href="#" class="more-btn btn">
+                            하나더 상품 더보기
+                            <img src="./assets/img/up-arrow.png" alt="화살표 아이콘" class="arrow-icon">
+                        </a>
+                    </div>
+
+                    <div class="conts1-tab2-wrap">
+                        <div class="conts1-tab2 tab">
+                            <div class="item tab2-item1">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab2-item1.webp" alt="전단 상품1" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">전단상품</span>
+                                        <p><span class="brand-name">비비고</span> 비비고군만두 315g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab2-item2">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab2-item1.webp" alt="전단 상품2" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">전단상품</span>
+                                        <p><span class="brand-name">비비고</span> 비비고군만두 315g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab2-item3">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab2-item1.webp" alt="전단 상품3" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">전단상품</span>
+                                        <p><span class="brand-name">비비고</span> 비비고군만두 315g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab2-item4">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab2-item1.webp" alt="전단 상품4" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">전단상품</span>
+                                        <p><span class="brand-name">비비고</span> 비비고군만두 315g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab2-item5">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab2-item1.webp" alt="전단 상품5" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">전단상품</span>
+                                        <p><span class="brand-name">비비고</span> 비비고군만두 315g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab2-item6">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab2-item1.webp" alt="전단 상품6" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">전단상품</span>
+                                        <p><span class="brand-name">비비고</span> 비비고군만두 315g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                        </div>
+                        <a href="#" class="more-btn btn">
+                            전단상품 더보기
+                            <img src="./assets/img/up-arrow.png" alt="화살표 아이콘" class="arrow-icon">
+                        </a>
+                    </div>
+
+                    <div class="conts1-tab3-wrap">
+                        <div class="conts1-tab3 tab">
+                            <div class="item tab3-item1">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab3-item1.webp" alt="오반장 상품1" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">오반장</span>
+                                        <p><span class="brand-name">비비고</span> CJ 비비고 소고기듬뿍 미역국 460g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab3-item2">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab3-item1.webp" alt="오반장 상품2" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">오반장</span>
+                                        <p><span class="brand-name">비비고</span> CJ 비비고 소고기듬뿍 미역국 460g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab3-item3">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab3-item1.webp" alt="오반장 상품3" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">오반장</span>
+                                        <p><span class="brand-name">비비고</span> CJ 비비고 소고기듬뿍 미역국 460g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab3-item4">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab3-item1.webp" alt="오반장 상품4" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">오반장</span>
+                                        <p><span class="brand-name">비비고</span> CJ 비비고 소고기듬뿍 미역국 460g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab3-item5">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab3-item1.webp" alt="오반장 상품5" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">오반장</span>
+                                        <p><span class="brand-name">비비고</span> CJ 비비고 소고기듬뿍 미역국 460g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                            <div class="item tab3-item6">
+                                <a href="#" class="item-link">
+                                    <img src="./assets/img/smile-fresh-tab3-item1.webp" alt="오반장 상품6" class="tab-item-img">
+                                    <div class="item-txt">
+                                        <span class="badge">오반장</span>
+                                        <p><span class="brand-name">비비고</span> CJ 비비고 소고기듬뿍 미역국 460g</p>
+                                        <p><span class="price">6,980</span>원</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="cart-icon">
+                                    <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                </a>
+                            </div>
+                        </div>
+                        <a href="#" class="more-btn btn">
+                            오반장 더보기
+                            <img src="./assets/img/up-arrow.png" alt="화살표 아이콘" class="arrow-icon">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="conts2">
+                        <ul class="conts-menu-list menu-list2">
+                            <li>
+                                <a href="#">베스트</a>
+                            </li>
+                            <li>
+                                <span>|</span>
+                            </li>
+                            <li>
+                                <a href="#">무료배송</a>
+                            </li>
+                        </ul>
+
+                        <div class="line"></div>
+
+                        <div class="conts2-tab1-wrap">
+                            <div class="conts2-tab1 tab">
+                                <div class="item tab1-item1">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab1-item1.webp" alt="베스트 상품1" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">1</span>
+                                            <p>신라면 10입 + 안성탕면 5입 + 너구리 5입 + 짜파게</p>
+                                            <p><span class="price">26,710</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab1-item2">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab1-item2.webp" alt="베스트 상품2" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">2</span>
+                                            <p><span class="brand-name">농심</span> 새우깡 8봉 + 매운새우깡 8봉</p>
+                                            <p><span class="price">20,500</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab1-item3">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab1-item3.webp" alt="베스트 상품3" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">3</span>
+                                            <p><span class="brand-name">농심</span> 신라면+튀김우동+새우탕+오짬뽕 6입4개(총24</p>
+                                            <p><span class="price">25,200</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab1-item4">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab1-item4.webp" alt="베스트 상품4" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">4</span>
+                                            <p><span class="brand-name">일리윤</span> 일리윤 세라마이드 아토로션 528ml 2개 +증</p>
+                                            <p><span class="price">43,000</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab1-item5">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab1-item5.webp" alt="베스트 상품5" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">5</span>
+                                            <p><span class="brand-name">농심</span> 신라면 5봉 + 너구리 5봉 + 짜파게티 5봉 + 오징</p>
+                                            <p><span class="price">22,200</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab1-item6">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab1-item6.webp" alt="베스트 상품6" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">6</span>
+                                            <p><span class="brand-name">웰치스</span> 웰치스 제로 그레이프+체리스트로베리+샤인</p>
+                                            <p><span class="price">23,000</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                            </div>
+                            <a href="#" class="more-btn btn">
+                                베스트 상품 더보기
+                                <img src="./assets/img/up-arrow.png" alt="화살표 아이콘" class="arrow-icon">
+                            </a>
+                        </div>
+
+                        <div class="conts2-tab2-wrap">
+                            <div class="conts2-tab2 tab">
+                                <div class="item tab2-item1">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab2-item1.webp" alt="무료 배송1" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">1</span>
+                                            <p>펩시제로 라임 제로카페인 355ml 24캔</p>
+                                            <p><span class="price">19,900</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab2-item2">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab2-item1.webp" alt="무료 배송2" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">1</span>
+                                            <p>펩시제로 라임 제로카페인 355ml 24캔</p>
+                                            <p><span class="price">19,900</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab2-item3">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab2-item1.webp" alt="무료 배송3" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">1</span>
+                                            <p>펩시제로 라임 제로카페인 355ml 24캔</p>
+                                            <p><span class="price">19,900</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab2-item4">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab2-item1.webp" alt="무료 배송4" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">1</span>
+                                            <p>펩시제로 라임 제로카페인 355ml 24캔</p>
+                                            <p><span class="price">19,900</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab2-item5">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab2-item1.webp" alt="무료 배송5" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">1</span>
+                                            <p>펩시제로 라임 제로카페인 355ml 24캔</p>
+                                            <p><span class="price">19,900</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                                <div class="item tab2-item6">
+                                    <a href="#" class="item-link">
+                                        <img src="./assets/img/smile-delivery-tab2-item1.webp" alt="무료 배송6" class="tab-item-img">
+                                        <div class="item-txt">
+                                            <span class="num-badge">1</span>
+                                            <p>펩시제로 라임 제로카페인 355ml 24캔</p>
+                                            <p><span class="price">19,900</span>원</p>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="cart-icon">
+                                        <img src="./assets/img/cart-icon.png" alt="장바구니 아이콘">
+                                    </a>
+                                </div>
+                            </div>
+                            <a href="#" class="more-btn btn">
+                                무료배송 상품 더보기
+                                <img src="./assets/img/up-arrow.png" alt="화살표 아이콘" class="arrow-icon">
+                            </a>
+                        </div>
+                    </div>
+            </section>
+
+
+        </main>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
